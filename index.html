@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>S.R.S Thavudu Mill — Karukkai Thavudu, Poosa, Cattle Feed &amp; Corn Flour</title>
+  <meta name="description" content="S.R.S Thavudu Mill supplies fresh Karukkai Thavudu, Poosa, quality Cattle Feed (Theevanam), and Corn Flour at fair daily rates. Retail, pre-orders, and bulk farm orders across Tamil Nadu.">
+  <meta name="keywords" content="S.R.S Thavudu Mill, Karukkai Thavudu, Poosa, Cattle Feed, Theevanam, Corn Flour, Rice Bran, Bulk Orders, Tamil Nadu">
+  <meta name="theme-color" content="#1E4635">
+
+  <!-- Open Graph / WhatsApp & Social Sharing Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="S.R.S Thavudu Mill">
+  <meta property="og:title" content="S.R.S Thavudu Mill — Pure Rice Bran &amp; Quality Cattle Feed">
+  <meta property="og:description" content="Daily rates for Karukkai Thavudu, Poosa, Cattle Feed (Theevanam), and Corn Flour. Call, WhatsApp, or pre-order bulk farm supplies easily in Tamil or English.">
+  <meta property="og:image" content="assets/logo.jpg">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:locale:alternate" content="ta_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="S.R.S Thavudu Mill — Quality Cattle Feed &amp; Rice Bran">
+  <meta name="twitter:description" content="Check today's rates for Karukkai Thavudu, Poosa, Cattle Feed, and Corn Flour. Bilingual Tamil/English site with WhatsApp bulk enquiry.">
+  <meta name="twitter:image" content="assets/logo.jpg">
+
+  <!-- Web Fonts with crisp English + Tamil pairings and graceful system fallbacks -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Favicon (update href if you replace assets/logo.jpg with a different filename) -->
+  <link rel="icon" href="assets/logo.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="assets/logo.jpg">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipToContent">Skip to main content</a>
+
+  <!-- Optional Top Announcement Banner (controlled by `announcementData` in js/data.js; hidden when empty/disabled) -->
+  <div id="announcement-bar" class="announcement-bar" role="status" aria-live="polite" hidden></div>
+
+  <!-- Sticky Mobile-First Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="S.R.S Thavudu Mill Home">
+        <span class="brand-logo-wrap">
+          <img src="assets/logo.jpg" alt="S.R.S Thavudu Mill Logo" class="brand-logo-img" data-media-logo decoding="async">
+        </span>
+        <span class="brand-text">
+          <span class="brand-name" id="header-brand-name">S.R.S Thavudu Mill</span>
+          <span class="brand-sub" id="header-brand-sub">Quality Cattle Feed &amp; Pure Rice Bran</span>
+        </span>
+      </a>
+
+      <!-- Desktop Inline Nav -->
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#home" class="nav-link active" data-section="home" data-i18n="navHome">Home</a>
+        <a href="#products" class="nav-link" data-section="products" data-i18n="navProducts">Products</a>
+        <a href="#preorder" class="nav-link" data-section="preorder" data-i18n="navPreorder">Pre-Order</a>
+        <a href="#video" class="nav-link" data-section="video" data-i18n="navVideo">Video</a>
+        <a href="#location" class="nav-link" data-section="location" data-i18n="navLocation">Location</a>
+        <a href="#contact" class="nav-link" data-section="contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <!-- Always-Visible Prominent Language Toggle + Actions -->
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switch" data-lang="en">
+          <span class="lang-slider" aria-hidden="true"></span>
+          <button type="button" class="lang-btn active" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="ta" aria-pressed="false" lang="ta">தமிழ்</button>
+        </div>
+
+        <a href="tel:+919840012345" class="btn btn-primary btn-sm header-call-btn" data-phone-link>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+          <span data-i18n="navCall">Call Now</span>
+        </a>
+
+        <button type="button" class="menu-btn" id="open-menu-btn" aria-label="Open navigation menu" aria-controls="mobile-nav-dialog" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Native Accessible Mobile Navigation Drawer -->
+  <dialog id="mobile-nav-dialog" class="mobile-nav-dialog" aria-label="Mobile menu">
+    <div class="mobile-nav-head">
+      <div class="brand">
+        <span class="brand-logo-wrap">
+          <img src="assets/logo.jpg" alt="S.R.S Thavudu Mill Logo" class="brand-logo-img" data-media-logo decoding="async">
+        </span>
+        <span class="brand-name" id="mobile-brand-name">S.R.S Thavudu Mill</span>
+      </div>
+      <button type="button" class="icon-close-btn" id="close-menu-btn" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav-lang">
+      <span class="mobile-nav-lang-label">Language / மொழி</span>
+      <div class="lang-toggle lang-toggle-lg" role="group" aria-label="Language switch" data-lang="en">
+        <span class="lang-slider" aria-hidden="true"></span>
+        <button type="button" class="lang-btn active" data-set-lang="en" aria-pressed="true">English</button>
+        <button type="button" class="lang-btn" data-set-lang="ta" aria-pressed="false" lang="ta">தமிழ்</button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav-links" aria-label="Mobile navigation links">
+      <a href="#home" class="mobile-link" data-close-menu data-i18n="navHome">Home</a>
+      <a href="#products" class="mobile-link" data-close-menu data-i18n="navProducts">Products</a>
+      <a href="#preorder" class="mobile-link" data-close-menu data-i18n="navPreorder">Pre-Order</a>
+      <a href="#video" class="mobile-link" data-close-menu data-i18n="navVideo">Video</a>
+      <a href="#location" class="mobile-link" data-close-menu data-i18n="navLocation">Location</a>
+      <a href="#contact" class="mobile-link" data-close-menu data-i18n="navContact">Contact</a>
+    </nav>
+
+    <div class="mobile-nav-cta">
+      <a href="tel:+919840012345" class="btn btn-primary btn-block" data-phone-link>
+        <span data-i18n="navCall">Call Now</span> &middot; <span data-phone-text>+91 98400 12345</span>
+      </a>
+      <a href="#contact" class="btn btn-whatsapp btn-block" id="mobile-wa-link" target="_blank" rel="noopener">
+        <span data-i18n="waCardBtn">Chat on WhatsApp</span>
+      </a>
+    </div>
+  </dialog>
+
+  <main id="main-content">
+    <!-- 1. WELCOMING HERO SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-mill.jpg" alt="" class="hero-img" id="hero-banner-img" fetchpriority="high" decoding="async">
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="heroEyebrow">Freshly Milled Daily • Wholesale &amp; Retail</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="heroTitle">Pure Rice Bran &amp; Quality Cattle Feed, Direct from the Mill.</h1>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            Welcome to S.R.S Thavudu Mill. We supply clean, nutrient-rich rice bran (thavudu), balanced cattle feed pellets, cold-pressed oil cakes, and custom grain grinding at fair daily rates for farmers and families.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#products" class="btn btn-accent btn-lg">
+              <span data-i18n="heroCtaProducts">View Products &amp; Rates</span>
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+            <a href="#preorder" class="btn btn-glass btn-lg">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                <path d="M3 6h18M16 10a4 4 0 0 1-8 0"/>
+              </svg>
+              <span data-i18n="heroCtaPreorder">Pre-Order / Bulk Enquiry</span>
+            </a>
+          </div>
+
+          <div class="hero-stats" role="list">
+            <div class="hero-stat" role="listitem">
+              <strong data-i18n="stat1Title">Fresh Daily</strong>
+              <span data-i18n="stat1Desc">Cleanly milled stock</span>
+            </div>
+            <div class="hero-stat" role="listitem">
+              <strong data-i18n="stat2Title">25 kg / 50 kg</strong>
+              <span data-i18n="stat2Desc">Bags &amp; loose retail</span>
+            </div>
+            <div class="hero-stat" role="listitem">
+              <strong data-i18n="stat3Title">Bulk Loading</strong>
+              <span data-i18n="stat3Desc">Easy farm pickup</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Official Brand Logo Crest Card (Desktop highlight, crisp framing on mobile) -->
+        <div class="hero-logo-card">
+          <img src="assets/logo.jpg" alt="S.R.S Thavudu Mill — Quality Cattle Feed Official Logo" class="hero-logo-img" data-media-logo decoding="async">
+        </div>
+      </div>
+
+      <a href="#products" class="scroll-cue" aria-label="Scroll to products">
+        <span data-i18n="scrollHint">Explore products</span>
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 9l6 6 6-6"/>
+        </svg>
+      </a>
+    </section>
+
+    <!-- 2. PRODUCTS, DESCRIPTIONS & RATES -->
+    <section id="products" class="section products-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="productsEyebrow">Our Offerings</span>
+          <h2 class="section-title" data-i18n="productsTitle">Products &amp; Current Rates</h2>
+          <p class="section-subtitle" data-i18n="productsSubtitle">
+            Transparent mill-direct pricing for both retail and bulk farm orders. Every product image is easily replaceable in assets/images/ or js/data.js.
+          </p>
+          <div class="rates-updated-bar" id="rates-updated-bar" aria-live="polite">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2"/>
+              <path d="M16 2v4M8 2v4M3 10h18"/>
+            </svg>
+            <span id="rates-updated-label">Rates updated on:</span>
+            <strong id="rates-updated-value">23 Dec 2026, 7:00 AM IST</strong>
+          </div>
+        </div>
+
+        <!-- Filter / Search / View Switch Toolbar -->
+        <div class="catalog-toolbar reveal">
+          <div class="category-pills" id="category-pills" role="tablist" aria-label="Product categories"></div>
+
+          <div class="toolbar-right">
+            <label class="search-box">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"/>
+                <path d="M21 21l-4.35-4.35"/>
+              </svg>
+              <input type="search" id="product-search" placeholder="Search bran, oil cake, pellets..." aria-label="Search products">
+            </label>
+
+            <div class="view-switch" role="group" aria-label="Display mode">
+              <button type="button" class="view-btn active" id="view-cards-btn" aria-pressed="true">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+                  <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+                  <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+                  <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+                </svg>
+                <span data-i18n="viewCards">Cards</span>
+              </button>
+              <button type="button" class="view-btn" id="view-table-btn" aria-pressed="false">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M3 6h18M3 12h18M3 18h18"/>
+                </svg>
+                <span data-i18n="viewTable">Rate List</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <p class="rates-note reveal">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 16v-4M12 8h.01"/>
+          </svg>
+          <span data-i18n="ratesNote">Indicative sample rates shown (update anytime in data.js). Digital weighing on every order.</span>
+        </p>
+
+        <!-- Product Card Grid -->
+        <div id="products-grid" class="products-grid" aria-live="polite"></div>
+
+        <!-- Compact Wholesale Rate Table View -->
+        <div id="products-table-wrap" class="rate-table-wrap" hidden>
+          <table class="rate-table">
+            <thead>
+              <tr>
+                <th data-i18n="tableProduct">Product</th>
+                <th data-i18n="tableUse">Best For</th>
+                <th class="num" data-i18n="tableRetail">Retail Rate</th>
+                <th class="num" data-i18n="tableBag">50 kg Bag</th>
+                <th class="action-col" data-i18n="tableAction">Action</th>
+              </tr>
+            </thead>
+            <tbody id="products-table-body"></tbody>
+          </table>
+        </div>
+
+        <!-- Empty Search State -->
+        <div id="products-empty" class="empty-state" hidden>
+          <p data-i18n="noResults">No matching products found. Try clearing your search or switching category.</p>
+          <button type="button" class="btn btn-outline btn-sm" id="clear-search-btn" data-i18n="clearSearch">Clear search</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. BILINGUAL PRE-ORDER & BULK ENQUIRY SECTION -->
+    <section id="preorder" class="section preorder-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="preorderEyebrow">Reserve Ahead • Save Time</span>
+          <h2 class="section-title" data-i18n="preorderTitle">Pre-Order &amp; Bulk Enquiry</h2>
+          <p class="section-subtitle" data-i18n="preorderSubtitle">
+            Book your rice bran and cattle feed ahead for ready pickup or local delivery, or submit a bulk wholesale enquiry for dairy farms, poultry farms, and retail shops.
+          </p>
+        </div>
+
+        <!-- Accessible Two-Tab Switcher -->
+        <div class="po-tabs reveal" role="tablist" aria-label="Order type">
+          <button type="button" role="tab" id="tab-preorder-btn" class="po-tab active" aria-selected="true" aria-controls="panel-preorder">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+              <path d="M3 6h18M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+            <span data-i18n="tabPreorder">Quick Pre-Order</span>
+          </button>
+          <button type="button" role="tab" id="tab-bulk-btn" class="po-tab" aria-selected="false" aria-controls="panel-bulk">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="1" y="3" width="15" height="13" rx="2"/>
+              <path d="M16 8h4l3 4v4h-7V8z"/>
+              <circle cx="5.5" cy="18.5" r="2.5"/>
+              <circle cx="18.5" cy="18.5" r="2.5"/>
+            </svg>
+            <span data-i18n="tabBulk">Bulk / Farm Enquiry</span>
+          </button>
+        </div>
+
+        <!-- TAB 1: QUICK PRE-ORDER -->
+        <div id="panel-preorder" class="po-panel reveal" role="tabpanel" aria-labelledby="tab-preorder-btn">
+          <form id="preorder-form" class="po-grid" novalidate>
+            <div class="po-form-card">
+              <div class="field">
+                <label for="po-product" data-i18n="poProductLabel">Select Product</label>
+                <select id="po-product" name="product"></select>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <span class="field-label-text" data-i18n="poPackLabel">Pack Size</span>
+                  <div class="choice-pills" id="po-pack-group" role="group" aria-label="Pack size">
+                    <button type="button" class="choice-pill active" data-pack="bag50" data-i18n="poPack50">50 kg Bag</button>
+                    <button type="button" class="choice-pill" data-pack="bag25" data-i18n="poPack25">25 kg Bag</button>
+                    <button type="button" class="choice-pill" data-pack="kg" data-i18n="poPackKg">Loose (kg)</button>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="po-qty" data-i18n="poQtyLabel">Quantity</label>
+                  <div class="qty-stepper">
+                    <button type="button" class="qty-btn" id="po-qty-minus" aria-label="Decrease quantity">−</button>
+                    <input type="number" id="po-qty" name="qty" min="1" max="500" value="2" inputmode="numeric">
+                    <button type="button" class="qty-btn" id="po-qty-plus" aria-label="Increase quantity">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <span class="field-label-text" data-i18n="poFulfillLabel">Collection Method</span>
+                  <div class="choice-pills" id="po-fulfill-group" role="group" aria-label="Collection method">
+                    <button type="button" class="choice-pill active" data-fulfill="pickup" data-i18n="poPickup">Mill Pickup</button>
+                    <button type="button" class="choice-pill" data-fulfill="delivery" data-i18n="poDelivery">Local Delivery</button>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label for="po-date" data-i18n="poDateLabel">Preferred Date</label>
+                  <input type="date" id="po-date" name="date">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="field">
+                  <label for="po-name" data-i18n="poNameLabel">Your Name</label>
+                  <input type="text" id="po-name" name="name" autocomplete="name" required placeholder="e.g. Murugan K.">
+                  <span class="field-error" id="po-err-name" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="po-phone" data-i18n="poPhoneLabel">Mobile Number</label>
+                  <input type="tel" id="po-phone" name="phone" autocomplete="tel" inputmode="tel" required placeholder="e.g. 98400 12345">
+                  <span class="field-error" id="po-err-phone" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="po-address" data-i18n="poAddressLabel">Village / Delivery Note (Optional)</label>
+                <input type="text" id="po-address" name="address" placeholder="e.g. Delivery near Panchayat office, morning preferred">
+              </div>
+            </div>
+
+            <!-- Live Summary Sidebar -->
+            <aside class="po-summary-card">
+              <div class="po-summary-head">
+                <img src="assets/images/karukkai-thavudu.jpg" alt="" id="po-preview-img" class="po-preview-img">
+                <div>
+                  <span class="po-summary-eyebrow" data-i18n="poSelectedLabel">Selected Item</span>
+                  <h3 id="po-summary-name">Karukkai Thavudu</h3>
+                  <span id="po-summary-pack" class="po-summary-meta">2 × 50 kg Bag</span>
+                </div>
+              </div>
+
+              <div class="po-summary-rows">
+                <div class="po-row">
+                  <span data-i18n="poUnitRateLabel">Unit Rate</span>
+                  <strong id="po-summary-unit">₹1,150</strong>
+                </div>
+                <div class="po-row">
+                  <span data-i18n="poFulfillLabel">Collection Method</span>
+                  <strong id="po-summary-fulfill">Mill Pickup</strong>
+                </div>
+                <div class="po-total-row">
+                  <span data-i18n="poEstimateLabel">Estimated Total</span>
+                  <strong id="po-summary-total">₹2,300</strong>
+                </div>
+              </div>
+
+              <p class="po-estimate-note" data-i18n="poEstimateNote">
+                Indicative mill estimate — final bill confirmed by phone/WhatsApp on exact daily rate &amp; weighing.
+              </p>
+
+              <div class="po-summary-actions">
+                <button type="submit" class="btn btn-whatsapp btn-block">
+                  <span data-i18n="poSendWaBtn">Confirm Pre-Order via WhatsApp</span>
+                </button>
+                <button type="button" class="btn btn-outline btn-block" id="po-save-ref-btn">
+                  <span data-i18n="poSaveRefBtn">Save Pre-Order Reference</span>
+                </button>
+              </div>
+
+              <!-- Confirmation Ticket -->
+              <div id="po-ref-ticket" class="ref-ticket" role="status" aria-live="polite" hidden>
+                <strong data-i18n="poRefHeading">Pre-Order Saved!</strong>
+                <div class="ref-code-row">
+                  <span data-i18n="poRefCodeLabel">Reference ID</span>
+                  <code id="po-ref-code">SRS-0000</code>
+                </div>
+                <p data-i18n="poRefSub">Your booking reference is ready. Call or send it on WhatsApp so we keep your bags packed.</p>
+                <a href="#preorder" id="po-ref-wa-link" class="btn btn-whatsapp btn-sm btn-block" target="_blank" rel="noopener" data-i18n="poRefWaFollow">Send Reference on WhatsApp</a>
+              </div>
+            </aside>
+          </form>
+        </div>
+
+        <!-- TAB 2: BULK / WHOLESALE FARM ENQUIRY -->
+        <div id="panel-bulk" class="po-panel" role="tabpanel" aria-labelledby="tab-bulk-btn" hidden>
+          <form id="bulk-form" class="po-form-card bulk-form-card" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="bk-type" data-i18n="bkBusinessLabel">Farm / Business Type</label>
+                <select id="bk-type" name="businessType"></select>
+              </div>
+              <div class="field">
+                <label for="bk-volume" data-i18n="bkVolumeLabel">Estimated Order Volume</label>
+                <select id="bk-volume" name="volume"></select>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field-label-text" data-i18n="bkProductsLabel">Select Products Required (Choose one or more)</span>
+              <div class="bulk-checks" id="bk-products-group"></div>
+              <span class="field-error" id="bk-err-products" aria-live="polite"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="bk-freq" data-i18n="bkFreqLabel">Order Frequency</label>
+                <select id="bk-freq" name="frequency"></select>
+              </div>
+              <div class="field">
+                <label for="bk-location" data-i18n="bkLocationLabel">Village / Town</label>
+                <input type="text" id="bk-location" name="location" placeholder="e.g. Pollachi / Karur / Nearest town">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="bk-name" data-i18n="bkNameLabel">Contact Person / Farm Name</label>
+                <input type="text" id="bk-name" name="name" required placeholder="e.g. Sri Murugan Dairy Farm">
+                <span class="field-error" id="bk-err-name" aria-live="polite"></span>
+              </div>
+              <div class="field">
+                <label for="bk-phone" data-i18n="bkPhoneLabel">Phone Number</label>
+                <input type="tel" id="bk-phone" name="phone" inputmode="tel" required placeholder="e.g. 98400 12345">
+                <span class="field-error" id="bk-err-phone" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="bk-notes" data-i18n="bkNotesLabel">Additional Details</label>
+              <textarea id="bk-notes" name="notes" rows="3" placeholder="Preferred loading vehicle, delivery date, or mix requirements..."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-whatsapp">
+                <span data-i18n="bkSendWaBtn">Send Bulk Enquiry via WhatsApp</span>
+              </button>
+              <button type="button" class="btn btn-outline" id="bk-save-btn">
+                <span data-i18n="bkSaveBtn">Request Wholesale Callback</span>
+              </button>
+            </div>
+
+            <div id="bk-feedback" class="form-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRUST HIGHLIGHTS STRIP -->
+    <section class="section trust-section" aria-labelledby="trust-heading">
+      <div class="container">
+        <h2 id="trust-heading" class="trust-heading reveal" data-i18n="trustTitle">Why Local Farmers Trust S.R.S</h2>
+        <div class="trust-grid">
+          <article class="trust-card reveal">
+            <span class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </span>
+            <h3 data-i18n="trust1Title">Pure &amp; Unadulterated</h3>
+            <p data-i18n="trust1Desc">Clean, freshly milled bran and authentic pressed oil cakes with zero filler dust.</p>
+          </article>
+
+          <article class="trust-card reveal">
+            <span class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v18M5 8h14M6 8l-2 6h4l-2-6zm12 0-2 6h4l-2-6zM8 21h8"/>
+              </svg>
+            </span>
+            <h3 data-i18n="trust2Title">Digital Weighing</h3>
+            <p data-i18n="trust2Desc">Every loose kilo and 50 kg sack is weighed transparently right in front of you.</p>
+          </article>
+
+          <article class="trust-card reveal">
+            <span class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.59 13.41 13.42 20.58a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"/>
+                <circle cx="7" cy="7" r="1.5"/>
+              </svg>
+            </span>
+            <h3 data-i18n="trust3Title">Fair Direct Pricing</h3>
+            <p data-i18n="trust3Desc">Honest mill-floor rates without middlemen, saving money on regular farm orders.</p>
+          </article>
+
+          <article class="trust-card reveal">
+            <span class="trust-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="1" y="3" width="15" height="13" rx="2"/>
+                <path d="M16 8h4l3 4v4h-7V8z"/>
+                <circle cx="5.5" cy="18.5" r="2.5"/>
+                <circle cx="18.5" cy="18.5" r="2.5"/>
+              </svg>
+            </span>
+            <h3 data-i18n="trust4Title">Fast Farm Loading</h3>
+            <p data-i18n="trust4Desc">Spacious courtyard access for autos, tempos, tractors, and bulk pickups.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROMOTIONAL VIDEO SECTION (HTML5 <video>, no autoplay, no muted) -->
+    <section id="video" class="section video-section">
+      <div class="container">
+        <div class="section-header section-header-light reveal">
+          <span class="eyebrow eyebrow-gold" data-i18n="videoEyebrow">Inside Our Mill</span>
+          <h2 class="section-title" data-i18n="videoTitle">Know More About Our Shop</h2>
+          <p class="section-subtitle" data-i18n="videoSubtitle">
+            Watch this short video to learn about S.R.S Thavudu Mill — our shop details, available cattle feed and rice bran products, and the fresh quality we deliver every day.
+          </p>
+        </div>
+
+        <div class="video-shell video-shell-native reveal" id="video-shell">
+          <video
+            id="promo-video-player"
+            class="promo-html5-video"
+            controls
+            playsinline
+            preload="metadata"
+            poster="assets/images/video-thumbnail.jpg"
+            aria-label="S.R.S Thavudu Mill promotional video">
+            <source id="promo-video-source" src="assets/videos/srs-shop-video.mp4" type="video/mp4">
+            <span data-i18n="videoUnsupported">Your browser does not support HTML5 video playback.</span>
+          </video>
+        </div>
+
+        <p class="video-config-note reveal" id="video-config-note" data-i18n="videoConfigNote">
+          Video file path: assets/videos/srs-shop-video.mp4 (thumbnail: assets/images/video-thumbnail.jpg). Tap Play to watch with sound.
+        </p>
+      </div>
+    </section>
+
+    <!-- 5. SHOP CONTACT & GOOGLE MAPS SECTION -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="contactEyebrow">Reach Us Anytime</span>
+          <h2 class="section-title" data-i18n="contactTitle">Shop Contact &amp; Location</h2>
+          <p class="section-subtitle" data-i18n="contactSubtitle">
+            Reach S.R.S Thavudu Mill directly by phone, WhatsApp, or visit our shop using Google Maps directions below.
+          </p>
+        </div>
+
+        <div class="contact-maps-grid">
+          <!-- Shop Info & 3 Clear Action Buttons -->
+          <div class="shop-contact-card reveal">
+            <div class="shop-contact-brand">
+              <span class="brand-logo-wrap">
+                <img src="assets/logo.jpg" alt="S.R.S Thavudu Mill Logo" class="brand-logo-img" data-media-logo decoding="async">
+              </span>
+              <div>
+                <h3 class="shop-contact-name" id="contact-shop-name">S.R.S Thavudu Mill</h3>
+                <p class="shop-contact-tagline" id="contact-shop-tagline">Pure Rice Bran &amp; Quality Cattle Feed</p>
+              </div>
+              <span class="status-pill contact-status-pill" id="live-status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="live-status-text">Open Now</span>
+              </span>
+            </div>
+
+            <div class="shop-detail-list">
+              <div class="info-block">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <div>
+                  <h4 data-i18n="contactAddressLabel">Address</h4>
+                  <p id="shop-address-text">No. 42, Mill Road, Near Bus Stand, Main Market Area, Tamil Nadu – 600001</p>
+                  <p class="detail-landmark" id="shop-landmark-text">Opposite Old Grain Market Yard (Easy tractor &amp; tempo loading access)</p>
+                </div>
+              </div>
+
+              <div class="info-block">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <div>
+                  <h4 data-i18n="contactPhoneLabel">Phone</h4>
+                  <a href="tel:+919840012345" class="detail-link" data-phone-link data-phone-text>+91 98400 12345</a>
+                </div>
+              </div>
+
+              <div class="info-block">
+                <span class="info-icon info-icon-wa" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                </span>
+                <div>
+                  <h4 data-i18n="contactWhatsappLabel">WhatsApp</h4>
+                  <a href="https://wa.me/919840012345" class="detail-link" id="contact-wa-text-link" target="_blank" rel="noopener" data-wa-text>+91 98400 12345</a>
+                </div>
+              </div>
+
+              <div class="info-block">
+                <span class="info-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <path d="M12 6v6l4 2"/>
+                  </svg>
+                </span>
+                <div class="hours-wrap">
+                  <h4 data-i18n="hoursHeading">Opening Hours</h4>
+                  <ul class="hours-list" id="hours-list"></ul>
+                </div>
+              </div>
+            </div>
+
+            <!-- 3 Clear Primary Action Buttons -->
+            <div class="contact-action-buttons">
+              <a href="tel:+919840012345" class="btn btn-primary" data-phone-link>
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span data-i18n="callNowAction">Call Now</span>
+              </a>
+
+              <a href="https://wa.me/919840012345" id="contact-wa-link" class="btn btn-whatsapp" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                <span data-i18n="whatsappChatAction">WhatsApp Chat</span>
+              </a>
+
+              <a href="https://maps.google.com/?q=Tamil+Nadu+Grain+Market+Mill+Road" id="directions-link" class="btn btn-outline" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11"/>
+                </svg>
+                <span data-i18n="getDirectionsAction">Get Directions</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Responsive Google Maps Embed Container -->
+          <div class="contact-map-card reveal" id="location">
+            <div class="contact-map-head">
+              <h3 data-i18n="contactMapTitle">Find Us on Google Maps</h3>
+              <button type="button" class="btn btn-ghost btn-sm" id="copy-address-btn">
+                <span data-i18n="copyAddressBtn">Copy Address</span>
+              </button>
+            </div>
+            <div class="map-embed-wrap map-embed-tall">
+              <!-- Replace the src URL (or shopInfo.mapEmbedUrl in js/data.js) with your exact shop coordinates -->
+              <iframe
+                id="google-map-iframe"
+                title="S.R.S Thavudu Mill Google Maps Location"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                allowfullscreen
+                src="https://maps.google.com/maps?q=Tamil+Nadu+Grain+Market+Mill+Road&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed">
+              </iframe>
+            </div>
+            <p class="map-fallback-note" data-i18n="mapFallbackNote">
+              If the map doesn't load offline, tap "Get Directions" to open Google Maps.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. PROFESSIONAL FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <a href="#home" class="brand footer-brand">
+          <span class="brand-logo-wrap brand-logo-footer">
+            <img src="assets/logo.jpg" alt="S.R.S Thavudu Mill Logo" class="brand-logo-img" data-media-logo decoding="async">
+          </span>
+          <span class="brand-text">
+            <span class="brand-name" id="footer-brand-name">S.R.S Thavudu Mill</span>
+            <span class="brand-sub" id="footer-brand-sub">Pure Rice Bran &amp; Quality Cattle Feed</span>
+          </span>
+        </a>
+        <p data-i18n="footerAbout">
+          Your trusted neighborhood source for pure rice bran, quality cattle &amp; poultry feeds, cold-pressed oil cakes, and custom grain grinding.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading" data-i18n="footerQuickLinks">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#home" data-i18n="navHome">Home</a></li>
+          <li><a href="#products" data-i18n="navProducts">Products</a></li>
+          <li><a href="#video" data-i18n="navVideo">Video</a></li>
+          <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading" data-i18n="footerContact">Contact</h3>
+        <ul class="footer-links footer-contact-list">
+          <li id="footer-address-short">No. 42, Mill Road, Tamil Nadu</li>
+          <li><span data-i18n="contactPhoneLabel">Phone</span>: <a href="tel:+919840012345" data-phone-link data-phone-text>+91 98400 12345</a></li>
+          <li><span data-i18n="contactWhatsappLabel">WhatsApp</span>: <a href="https://wa.me/919840012345" id="footer-wa-link" target="_blank" rel="noopener" data-wa-text>+91 98400 12345</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p id="footer-copyright" data-i18n="footerCopyrightText">&copy; 2026 S.R.S Thavudu Mill. All rights reserved.</p>
+      <p class="footer-note" data-i18n="footerNote">Update shop details, video path &amp; daily rates anytime in js/data.js.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Quick-Action Bar (< 768px only) -->
+  <nav class="mobile-bottom-bar" aria-label="Quick contact actions">
+    <a href="tel:+919840012345" class="bottom-action" data-phone-link>
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+      <span data-i18n="bottomCall">Call</span>
+    </a>
+    <a href="#contact" id="bottom-wa-link" class="bottom-action bottom-action-wa" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+      </svg>
+      <span data-i18n="bottomWa">WhatsApp</span>
+    </a>
+    <a href="https://maps.google.com/?q=Tamil+Nadu+Grain+Market+Mill+Road" id="bottom-map-link" class="bottom-action" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+        <circle cx="12" cy="10" r="3"/>
+      </svg>
+      <span data-i18n="bottomMap">Map</span>
+    </a>
+    <button type="button" class="bottom-action" id="bottom-chat-btn">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      </svg>
+      <span data-i18n="bottomChat">Chat</span>
+    </button>
+  </nav>
+
+  <!-- Floating Five-Option Chatbot Launcher -->
+  <button type="button" class="chat-fab" id="chat-fab" aria-expanded="false" aria-controls="chatbot-panel">
+    <span class="chat-fab-dot" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+      <path d="M8 10h8M8 14h5"/>
+    </svg>
+    <span class="chat-fab-label" data-i18n="chatFabLabel">Ask Assistant</span>
+  </button>
+
+  <!-- Interactive Five-Option Chatbot Panel -->
+  <section id="chatbot-panel" class="chatbot-panel" role="dialog" aria-modal="false" aria-labelledby="chat-title" hidden>
+    <header class="chat-header">
+      <div class="chat-header-info">
+        <span class="chat-avatar">
+          <img src="assets/logo.jpg" alt="S.R.S Mill" class="chat-avatar-img" data-media-logo decoding="async">
+        </span>
+        <div>
+          <h2 id="chat-title" class="chat-title" data-i18n="chatTitle">S.R.S Mill Assistant</h2>
+          <p class="chat-status">
+            <span class="pulse-dot pulse-dot-sm" aria-hidden="true"></span>
+            <span data-i18n="chatStatus">Online • 5 Quick Options</span>
+          </p>
+        </div>
+      </div>
+      <div class="chat-header-actions">
+        <button type="button" class="chat-lang-mini" id="chat-lang-switch" title="Switch language">தமிழ்</button>
+        <button type="button" class="chat-close-btn" id="chat-close-btn" aria-label="Close chat">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <path d="M18 6L6 18M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="chat-messages" id="chat-messages" aria-live="polite"></div>
+
+    <div class="chat-options-tray" id="chat-options-tray"></div>
+  </section>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Official Supabase JS v2 CDN (public read-only + anonymous analytics) -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2" defer></script>
+  <script src="js/data.js" defer></script>
+  <script src="data.js" defer></script>
+  <script src="js/supabase-client.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
