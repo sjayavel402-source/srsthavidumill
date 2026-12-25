@@ -12,8 +12,8 @@
   "use strict";
 
   const SUPABASE_CONFIG = {
-    url: "https://YOUR_PROJECT_REF.supabase.co", // Replace with your Supabase Project URL
-    anonKey: "YOUR_SUPABASE_ANON_PUBLIC_KEY",    // Replace with your Supabase anon public key ONLY
+    url: "https://oaxwemrnhilnfrxadmpv.supabase.co", // Replace with your Supabase Project URL
+    anonKey: "sb_publishable_Tu7n3fxJZ8WERdXh-GgQ4g_za9Lfclr",    // Replace with your Supabase anon public key ONLY
   };
 
   function isConfigured() {
