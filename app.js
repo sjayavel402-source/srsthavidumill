@@ -26,6 +26,7 @@
   };
 
   const $ = (sel, root = document) => root.querySelector(sel);
+
   const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
 
   function getSavedLang() {
@@ -52,15 +53,17 @@
   }
 
   function escapeHtml(str) {
+    if (str === null || str === undefined) return "";
     return String(str)
-      .replaceAll("&", "&amp;")
+      .replaceAll("&", "&")
       .replaceAll("<", "&lt;")
       .replaceAll(">", "&gt;")
-      .replaceAll('"', "&quot;")
-      .replaceAll("'", "&#39;");
+      .replaceAll('"', '"')
+      .replaceAll("'", "'");
   }
 
   function formatINR(num) {
+    if (typeof num !== "number" || isNaN(num)) return "₹0";
     return `₹${Math.round(num).toLocaleString("en-IN")}`;
   }
 
@@ -654,9 +657,6 @@
     tableBtn?.addEventListener("click", () => setMode("table"));
   }
 
-  /* ========================================================================
-     Bilingual Pre-Order & Bulk Enquiry Section
-     ======================================================================== */
   function switchPreorderTab(tab) {
     poState.activeTab = tab === "bulk" ? "bulk" : "preorder";
     const isPO = poState.activeTab === "preorder";
@@ -882,7 +882,7 @@
         list.unshift({ code, ...poState, date: $("#po-date")?.value, name: poName.value.trim(), createdAt: Date.now() });
         localStorage.setItem(STORAGE_PREORDERS_KEY, JSON.stringify(list.slice(0, 10)));
       } catch (_) {
-        /* ignore */
+        // ignore
       }
       if (refCodeEl) refCodeEl.textContent = code;
       if (refWaLink) refWaLink.href = buildWhatsAppUrl(buildPreorderMessage(code));
@@ -906,7 +906,6 @@
       showToast(`${t("poRefHeading")} (${code})`);
     });
 
-    // Bulk / Wholesale Enquiry
     const bkForm = $("#bulk-form");
     const bkName = $("#bk-name");
     const bkPhone = $("#bk-phone");
@@ -986,9 +985,6 @@
     });
   }
 
-  /* ========================================================================
-     Promotional Video Section (Native HTML5 <video>, no autoplay, no muted)
-     ======================================================================== */
   function setupPromoVideo() {
     const video = $("#promo-video-player");
     const source = $("#promo-video-source");
@@ -1004,7 +1000,6 @@
       }
     }
 
-    // Explicitly guarantee audio-ready manual playback (no autoplay, no muted)
     video.autoplay = false;
     video.muted = false;
     video.controls = true;
@@ -1017,13 +1012,8 @@
     });
   }
 
-  function updateVideoCaptionsAndChapters() {
-    // Native HTML5 video uses bilingual title/subtitle/note via data-i18n
-  }
+  function updateVideoCaptionsAndChapters() {}
 
-  /* ========================================================================
-     Copy Buttons & Quick Contact Form
-     ======================================================================== */
   async function copyToClipboard(text, successMsg) {
     try {
       await navigator.clipboard.writeText(text);
@@ -1122,20 +1112,47 @@
   }
 
   /* ========================================================================
-     Interactive Five-Option Bilingual Chatbot (Reads `window.chatbotData`)
-     - Pure Vanilla JS • No external AI / API • No registration or forms
-     - Dynamically syncs rates & availability directly from `productsData`
-     - Automatically follows the active website language in real time
+     Interactive Five-Option Bilingual Chatbot
+     Reads directly from localStorage / DOM or window.chatbotData
      ======================================================================== */
   let chatOpen = false;
   let chatStarted = false;
-  let activeChatOptionId = null; // null = showing 5-option menu, string = showing answer
+  let activeChatOptionId = null;
 
   function getChatStrings() {
     const store = window.chatbotData;
     if (store && store[currentLang]) return store[currentLang];
     if (store && store.en) return store.en;
     return null;
+  }
+
+  function getOptionId(opt, idx) {
+    if (!opt) return String(idx + 1);
+    return opt.option_key || opt.key || opt.id || String(idx + 1);
+  }
+
+  function getOptionLabel(opt, idx) {
+    if (!opt) return (t("optionLabel") || "Option") + " " + (idx + 1);
+
+    const raw =
+      opt.label ||
+      opt.option_label_in_db ||
+      opt.option_text ||
+      opt.optionText ||
+      opt.title ||
+      opt.name;
+
+    const clean = String(raw ?? "").trim();
+
+    if (
+      !clean ||
+      clean.toLowerCase() === "undefined" ||
+      clean.toLowerCase() === "null"
+    ) {
+      return (t("optionLabel") || "Option") + " " + (idx + 1);
+    }
+
+    return clean;
   }
 
   function nowTimeLabel() {
@@ -1182,8 +1199,9 @@
 
     if (chatStarted) {
       if (activeChatOptionId) {
-        const opt = cs.options.find((o) => o.id === activeChatOptionId);
-        renderChatAnswerImmediate(activeChatOptionId, opt ? opt.label : "");
+        const idx = cs.options.findIndex((o, i) => getOptionId(o, i) === activeChatOptionId);
+        const opt = idx >= 0 ? cs.options[idx] : null;
+        renderChatAnswerImmediate(activeChatOptionId, opt ? getOptionLabel(opt, idx) : "");
       } else {
         showChatMenu();
       }
@@ -1205,26 +1223,28 @@
   function renderChatOptions() {
     const tray = $("#chat-options-tray");
     const cs = getChatStrings();
-    if (!tray || !cs) return;
+    if (!tray || !cs || !Array.isArray(cs.options)) return;
 
     tray.classList.remove("is-answer-mode");
-    // Display EXACTLY FIVE clickable main option buttons from chatbotData
     tray.innerHTML = cs.options
       .slice(0, 5)
-      .map(
-        (opt, idx) =>
-          `<button type="button" class="chat-opt-btn" data-chat-opt="${escapeHtml(opt.id)}">
+      .map((opt, idx) => {
+        const id = getOptionId(opt, idx);
+        const label = getOptionLabel(opt, idx);
+        return `<button type="button" class="chat-opt-btn" data-chat-opt="${escapeHtml(id)}">
             <span class="chat-opt-num">${idx + 1}</span>
-            <span>${escapeHtml(opt.label)}</span>
-          </button>`
-      )
+            <span>${escapeHtml(label)}</span>
+          </button>`;
+      })
       .join("");
 
     $$(".chat-opt-btn", tray).forEach((btn) => {
       btn.addEventListener("click", () => {
         const id = btn.dataset.chatOpt;
-        const opt = cs.options.find((o) => o.id === id);
-        handleChatOption(id, opt ? opt.label : btn.textContent.trim());
+        const idx = cs.options.findIndex((o, i) => getOptionId(o, i) === id);
+        const opt = cs.options[idx];
+        const label = opt ? getOptionLabel(opt, idx) : btn.textContent.replace(/^\d+\s*/, "").trim();
+        handleChatOption(id, label);
       });
     });
   }
@@ -1248,7 +1268,6 @@
 
     switch (optId) {
       case "rates": {
-        // Option 1: Dynamically pulled from productsData
         const updated = meta
           ? currentLang === "ta"
             ? meta.lastUpdatedTa
@@ -1268,7 +1287,6 @@
       }
 
       case "available": {
-        // Option 2: Dynamically list currently available products from productsData
         const available = products.filter((p) => p.status !== "out_of_stock" && p.inStock !== false);
         if (!available.length) {
           return `<p>${escapeHtml(r.availableEmpty)}</p>`;
@@ -1288,7 +1306,6 @@
       }
 
       case "location": {
-        // Option 3: Shop address, Google Maps link & Get Directions button
         const addr = currentLang === "ta" ? DATA.contact.addressTa : DATA.contact.addressEn;
         const landmark = currentLang === "ta" ? DATA.contact.landmarkTa : DATA.contact.landmarkEn;
         const mapUrl = DATA.contact.googleMapsUrl;
@@ -1303,7 +1320,6 @@
       }
 
       case "contact": {
-        // Option 4: Phone & WhatsApp with Call Now (tel:) & WhatsApp (wa.me) buttons
         const waUrl = buildWhatsAppUrl(r.whatsappGreeting);
         return `
           <p>${escapeHtml(r.contactIntro)}</p>
@@ -1323,7 +1339,6 @@
 
       case "preorder":
       default: {
-        // Option 5: Exact bilingual Pre-Order / Bulk Order Enquiry text + Call Now button
         return `
           <p><strong>${escapeHtml(r.preorderTitle)}</strong></p>
           <p class="chat-bulk-text">${escapeHtml(r.preorderText)}</p>
@@ -1407,9 +1422,6 @@
     });
   }
 
-  /* ========================================================================
-     Boot (Renders instantly from local sample data, then hydrates from Supabase)
-     ======================================================================== */
   document.addEventListener("DOMContentLoaded", () => {
     bindMediaAssets();
     setupLanguageToggles();
@@ -1423,11 +1435,9 @@
     setupAnonymousAnalytics();
     applyLanguage(currentLang, false);
 
-    // Fetch live public data from Supabase if keys are configured in js/supabase-client.js
     if (window.SRS_SUPABASE && typeof window.SRS_SUPABASE.fetchLiveData === "function") {
       window.SRS_SUPABASE.fetchLiveData().then((result) => {
         if (result && result.updated) {
-          // Ensure selected pre-order product still exists in live dataset
           if (!DATA.products.some((p) => p.id === poState.productId) && DATA.products[0]) {
             poState.productId = DATA.products[0].id;
           }

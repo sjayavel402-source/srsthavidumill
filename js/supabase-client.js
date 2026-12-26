@@ -133,7 +133,10 @@
       const mapOpts = (lang) =>
         rows.map((r) => ({
           id: r.option_key || `opt_${r.option_number}`,
-          label: lang === "ta" ? r.title_ta : r.title_en,
+          label:
+            lang === "ta"
+              ? r.title_ta || r.label_ta || r.button_text_ta || r.option_text_ta || r.button_text || r.label
+              : r.title_en || r.label_en || r.button_text_en || r.option_text_en || r.button_text || r.label,
         }));
 
       window.chatbotData.en.options = mapOpts("en");

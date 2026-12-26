@@ -9,31 +9,19 @@
  *   - "in_stock"     -> "In Stock" / "கையிருப்பில் உள்ளது" (Green badge)
  *   - "low_stock"    -> "Low Stock" / "குறைந்த இருப்பு" (Amber badge)
  *   - "out_of_stock" -> "Out of Stock" / "இருப்பில் இல்லை" (Red badge)
- *
- * To replace any product image, overwrite the matching file inside `assets/images/`
- * OR change its `image:` path below.
- *
- * PHASE 2 (FUTURE DATABASE — SUPABASE) READY:
- * Later, replace the static `ratesMeta`, `productsData`, `chatbotData`, `shopInfo`,
- * and `announcementData` objects below with live async Supabase queries, e.g.:
- *   // const { data: products } = await supabase.from('products').select('*').order('id');
- *   // const { data: settings } = await supabase.from('shop_info').select('*').single();
- *   // const { data: faqRows }  = await supabase.from('chatbot_options').select('*');
- * The UI in app.js already reads everything dynamically from these objects.
  */
 
 // Optional Top Announcement Banner (set `enabled: true` and enter Tamil/English text)
 const announcementData = {
   enabled: false,
-  textEn: "", // e.g., "Special Notice: Fresh Corn Flour batch arriving tomorrow at 7:00 AM!"
-  textTa: "", // e.g., "சிறப்பு அறிவிப்பு: நாளை காலை 7 மணிக்கு புதிய மக்காச்சோள மாவு வருகிறது!"
+  textEn: "",
+  textTa: "",
 };
 window.announcementData = announcementData;
 
 const ratesMeta = {
   lastUpdatedLabelEn: "Rates updated on:",
   lastUpdatedLabelTa: "விலை புதுப்பிக்கப்பட்ட தேதி:",
-  // Update this date & time whenever you change daily rates below:
   lastUpdatedEn: "23 Dec 2026, 7:00 AM IST",
   lastUpdatedTa: "23 டிசம்பர் 2026, காலை 7:00 மணி",
 };
@@ -62,7 +50,7 @@ const productsData = [
     badgeTa: "அன்றாட தேர்வு",
     useEn: "Cattle & Buffalo",
     useTa: "மாடு & எருமை",
-    status: "in_stock", // "in_stock" | "low_stock" | "out_of_stock"
+    status: "in_stock",
     inStock: true,
     availabilityEn: "In Stock",
     availabilityTa: "கையிருப்பில் உள்ளது",
@@ -153,16 +141,13 @@ const productsData = [
   },
 ];
 
-// Export globally so both data.js and app.js can read the exact same source of truth
 window.ratesMeta = ratesMeta;
 window.productsData = productsData;
 
 /**
  * S.R.S Thavudu Mill — Centralized Five-Option Bilingual Chatbot Data
  * ===================================================================
- * Edit all chatbot titles, button labels, option names, and answers here.
- * Options 1 & 2 automatically pull live data from `productsData` above!
- * Options 3 & 4 automatically pull address, phone & WhatsApp from `data.js`.
+ * Includes fallback label keys (label, labelEn/Ta, title, text) to prevent "undefined"
  */
 const chatbotData = {
   en: {
@@ -175,11 +160,46 @@ const chatbotData = {
       "Vanakkam! 🙏 Welcome to S.R.S Thavudu Mill. Please choose one of the 5 options below for instant information:",
     backToMenu: "← Back to Menu",
     options: [
-      { id: "rates", label: "Products & Current Rates" },
-      { id: "available", label: "Available Products" },
-      { id: "location", label: "Shop Location" },
-      { id: "contact", label: "Contact Details" },
-      { id: "preorder", label: "Pre-Order / Bulk Order Enquiry" },
+      {
+        id: "rates",
+        option_key: "rates",
+        label: "Products & Current Rates",
+        labelEn: "Products & Current Rates",
+        title: "Products & Current Rates",
+        text: "Products & Current Rates",
+      },
+      {
+        id: "available",
+        option_key: "available",
+        label: "Available Products",
+        labelEn: "Available Products",
+        title: "Available Products",
+        text: "Available Products",
+      },
+      {
+        id: "location",
+        option_key: "location",
+        label: "Shop Location",
+        labelEn: "Shop Location",
+        title: "Shop Location",
+        text: "Shop Location",
+      },
+      {
+        id: "contact",
+        option_key: "contact",
+        label: "Contact Details",
+        labelEn: "Contact Details",
+        title: "Contact Details",
+        text: "Contact Details",
+      },
+      {
+        id: "preorder",
+        option_key: "preorder",
+        label: "Pre-Order / Bulk Order Enquiry",
+        labelEn: "Pre-Order / Bulk Order Enquiry",
+        title: "Pre-Order / Bulk Order Enquiry",
+        text: "Pre-Order / Bulk Order Enquiry",
+      },
     ],
     replies: {
       ratesIntro: "Here are our current mill rates:",
@@ -211,11 +231,46 @@ const chatbotData = {
       "வணக்கம்! 🙏 எஸ்.ஆர்.எஸ் தவுடு மில்லுக்கு வரவேற்கிறோம். உடனடி தகவலுக்கு கீழே உள்ள 5 தேர்வுகளில் ஒன்றைத் தேர்ந்தெடுக்கவும்:",
     backToMenu: "← மெனுவிற்குத் திரும்பு",
     options: [
-      { id: "rates", label: "பொருட்கள் & தற்போதைய விலைகள்" },
-      { id: "available", label: "கையிருப்பில் உள்ள பொருட்கள்" },
-      { id: "location", label: "கடையின் இடம்" },
-      { id: "contact", label: "தொடர்பு விவரங்கள்" },
-      { id: "preorder", label: "முன்பதிவு / மொத்த ஆர்டர் விசாரணை" },
+      {
+        id: "rates",
+        option_key: "rates",
+        label: "பொருட்கள் & தற்போதைய விலைகள்",
+        labelTa: "பொருட்கள் & தற்போதைய விலைகள்",
+        title: "பொருட்கள் & தற்போதைய விலைகள்",
+        text: "பொருட்கள் & தற்போதைய விலைகள்",
+      },
+      {
+        id: "available",
+        option_key: "available",
+        label: "கையிருப்பில் உள்ள பொருட்கள்",
+        labelTa: "கையிருப்பில் உள்ள பொருட்கள்",
+        title: "கையிருப்பில் உள்ள பொருட்கள்",
+        text: "கையிருப்பில் உள்ள பொருட்கள்",
+      },
+      {
+        id: "location",
+        option_key: "location",
+        label: "கடையின் இடம்",
+        labelTa: "கடையின் இடம்",
+        title: "கடையின் இடம்",
+        text: "கடையின் இடம்",
+      },
+      {
+        id: "contact",
+        option_key: "contact",
+        label: "தொடர்பு விவரங்கள்",
+        labelTa: "தொடர்பு விவரங்கள்",
+        title: "தொடர்பு விவரங்கள்",
+        text: "தொடர்பு விவரங்கள்",
+      },
+      {
+        id: "preorder",
+        option_key: "preorder",
+        label: "முன்பதிவு / மொத்த ஆர்டர் விசாரணை",
+        labelTa: "முன்பதிவு / மொத்த ஆர்டர் விசாரணை",
+        title: "முன்பதிவு / மொத்த ஆர்டர் விசாரணை",
+        text: "முன்பதிவு / மொத்த ஆர்டர் விசாரணை",
+      },
     ],
     replies: {
       ratesIntro: "எங்கள் தற்போதைய மில் விலைகள்:",
@@ -243,9 +298,6 @@ window.chatbotData = chatbotData;
 
 /**
  * S.R.S Thavudu Mill — Centralized Shop Info, Contact, Maps & Video Config
- * ========================================================================
- * Update your shop name, phone, WhatsApp number, full address, Google Maps
- * link/embed URL, and promotional video path in ONE place right here.
  */
 const shopInfo = {
   nameEn: "S.R.S Thavudu Mill",
@@ -256,7 +308,7 @@ const shopInfo = {
   phoneDisplay: "+91 98400 12345",
   phoneHref: "+919840012345",
   whatsappDisplay: "+91 98400 12345",
-  whatsappDigits: "919840012345", // Country code + number, NO '+' or spaces
+  whatsappDigits: "919840012345",
   email: "info@srsthavudumill.in",
 
   addressEn: "No. 42, Mill Road, Near Bus Stand, Main Market Area, Tamil Nadu – 600001",
@@ -264,16 +316,13 @@ const shopInfo = {
   landmarkEn: "Opposite Old Grain Market Yard (Easy tractor & tempo loading access)",
   landmarkTa: "பழைய தானிய சந்தை எதிரில் (டிராக்டர் மற்றும் டெம்போ ஏற்றுவதற்கு எளிய வழி)",
 
-  // Replace with your exact shop coordinates or Google Maps share URL / embed URL
   mapQuery: "Tamil Nadu Grain Market Mill Road",
   googleMapsUrl: "https://maps.google.com/?q=Tamil+Nadu+Grain+Market+Mill+Road",
   mapEmbedUrl:
     "https://maps.google.com/maps?q=Tamil+Nadu+Grain+Market+Mill+Road&t=&z=13&ie=UTF8&iwloc=&output=embed",
 
-  // Promotional HTML5 Video (NO autoplay, NO muted — customers click Play with sound)
-  promoVideoSrc: "assets/videos/srs-shop-video.mp4",
+  promoVideoSrc: "assets/videos/srs-star-video.mp4",
   promoVideoPoster: "assets/images/video-thumbnail.jpg",
 };
 
 window.shopInfo = shopInfo;
-
