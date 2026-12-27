@@ -299,10 +299,10 @@ window.SHOP_DATA = {
         "Watch this short video to learn about S.R.S Thavudu Mill — our shop details, available cattle feed and rice bran products, and the fresh quality we deliver every day.",
       videoBadge: "Promotional Video",
       videoConfigNote:
-        "Video file path: assets/videos/srs-shop-video.mp4 (thumbnail: assets/images/video-thumbnail.jpg). Tap Play to watch with sound.",
+        "Video file path: assets/videos/srs-star-video.mp4 (thumbnail: assets/images/video-thumbnail.jpg). Tap Play to watch with sound.",
       videoUnsupported: "Your browser does not support HTML5 video playback.",
       videoMissingNote:
-        "To display your shop video here, add your MP4 file at assets/videos/srs-shop-video.mp4 (editable in js/data.js).",
+        "To display your shop video here, add your MP4 file at assets/videos/srs-star-video.mp4 (editable in js/data.js).",
 
       locationEyebrow: "Visit the Mill",
       locationTitle: "Shop Location & Google Maps",
@@ -523,10 +523,10 @@ window.SHOP_DATA = {
         "எங்கள் கடையின் விவரங்கள், கையிருப்பில் உள்ள தவிடு மற்றும் கால்நடை தீவனப் பொருட்கள் மற்றும் பொருட்களின் தூய தரம் குறித்து அறிய இந்தச் சிறு காணொளியைப் பாருங்கள்.",
       videoBadge: "அறிமுகக் காணொளி",
       videoConfigNote:
-        "காணொளி கோப்பு: assets/videos/srs-shop-video.mp4 (படம்: assets/images/video-thumbnail.jpg). ஒலியுடன் பார்க்க Play பொத்தானை அழுத்தவும்.",
+        "காணொளி கோப்பு: assets/videos/srs-star-video.mp4 (படம்: assets/images/video-thumbnail.jpg). ஒலியுடன் பார்க்க Play பொத்தானை அழுத்தவும்.",
       videoUnsupported: "உங்கள் உலாவி HTML5 காணொளியை ஆதரிக்கவில்லை.",
       videoMissingNote:
-        "உங்கள் கடை காணொளியை இங்கே காட்ட, assets/videos/srs-shop-video.mp4 கோப்பைச் சேர்க்கவும் (js/data.js-ல் மாற்றலாம்).",
+        "உங்கள் கடை காணொளியை இங்கே காட்ட, assets/videos/srs-star-video.mp4 கோப்பைச் சேர்க்கவும் (js/data.js-ல் மாற்றலாம்).",
 
       locationEyebrow: "நேரில் வருகை தாருங்கள்",
       locationTitle: "கடை இடம் & கூகுள் மேப்",
