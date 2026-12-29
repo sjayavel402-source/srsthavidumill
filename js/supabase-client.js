@@ -130,14 +130,18 @@
     // 2. Live 5-Option Bilingual Chatbot Content
     if (chatRes.status === "fulfilled" && !chatRes.value.error && Array.isArray(chatRes.value.data) && chatRes.value.data.length > 0 && window.chatbotData) {
       const rows = chatRes.value.data.slice(0, 5);
-      const mapOpts = (lang) =>
-        rows.map((r) => ({
-          id: r.option_key || `opt_${r.option_number}`,
-          label:
+      const mapOpts = (lang) => {
+        const local = window.chatbotData[lang].options;
+        return rows.map((r, i) => {
+          const id = r.option_key || `opt_${r.option_number}`;
+          const fallback = (local.find((o) => o.id === id) || local[i] || {}).label;
+          const label =
             lang === "ta"
-              ? r.title_ta || r.label_ta || r.button_text_ta || r.option_text_ta || r.button_text || r.label
-              : r.title_en || r.label_en || r.button_text_en || r.option_text_en || r.button_text || r.label,
-        }));
+              ? r.title_ta || r.label_ta || r.button_text_ta || r.option_text_ta
+              : r.title_en || r.label_en || r.button_text_en || r.option_text_en;
+          return { id, label: label || r.button_text || r.label || fallback };
+        });
+      };
 
       window.chatbotData.en.options = mapOpts("en");
       window.chatbotData.ta.options = mapOpts("ta");
