@@ -302,8 +302,8 @@ window.chatbotData = chatbotData;
 const shopInfo = {
   nameEn: "S.R.S Thavudu Mill",
   nameTa: "எஸ்.ஆர்.எஸ் தவுடு மில்",
-  taglineEn: "Pure Rice Bran & Quality Cattle Feed",
-  taglineTa: "தூய அரிசி தவுடு & தரமான கால்நடை தீவனம்",
+  taglineEn: "Pure Karukka Rice Bran & Quality Cattle Feed",
+  taglineTa: "சுத்தமான கருக்கா தவிடு & தரமான கால்நடை தீவனம்",
 
   phoneDisplay: "+91 98400 12345",
   phoneHref: "+919840012345",
