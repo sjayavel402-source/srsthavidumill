@@ -29,8 +29,8 @@ window.SHOP_DATA = {
     nameEn: (window.shopInfo && window.shopInfo.nameEn) || "S.R.S Thavudu Mill",
     nameTa: (window.shopInfo && window.shopInfo.nameTa) || "எஸ்.ஆர்.எஸ் தவுடு மில்",
     shortName: "S.R.S",
-    taglineEn: (window.shopInfo && window.shopInfo.taglineEn) || "Quality Cattle Feed & Pure Rice Bran",
-    taglineTa: (window.shopInfo && window.shopInfo.taglineTa) || "தரமான கால்நடை தீவனம் & தூய அரிசி தவுடு",
+    taglineEn: (window.shopInfo && window.shopInfo.taglineEn) || "Quality Cattle Feed & Pure Karukka Rice Bran",
+    taglineTa: (window.shopInfo && window.shopInfo.taglineTa) || "தரமான கால்நடை தீவனம் & சுத்தமான கருக்கா தவிடு",
   },
 
   /**
@@ -99,7 +99,7 @@ window.SHOP_DATA = {
         titleEn: "S.R.S Thavudu Mill",
         titleTa: "எஸ்.ஆர்.எஸ் தவுடு மில்",
         subtitleEn: "Quality cattle feed and freshly milled golden rice bran directly from our mill floor.",
-        subtitleTa: "தரமான கால்நடை தீவனம் மற்றும் தினமும் புதிதாக அரைக்கப்பட்ட தூய அரிசி தவுடு.",
+        subtitleTa: "தரமான கால்நடை தீவனம் மற்றும் தினமும் புதிதாக அரைக்கப்பட்ட சுத்தமான கருக்கா தவிடு.",
         zoomFrom: 1.02,
         zoomTo: 1.12,
         panX: -12,
@@ -183,7 +183,7 @@ window.SHOP_DATA = {
    */
   i18n: {
     en: {
-      pageTitle: "S.R.S Thavudu Mill — Quality Cattle Feed & Pure Rice Bran",
+      pageTitle: "S.R.S Thavudu Mill — Quality Cattle Feed & Pure Karukka Rice Bran",
       skipToContent: "Skip to main content",
       navHome: "Home",
       navProducts: "Products",
@@ -196,9 +196,10 @@ window.SHOP_DATA = {
       closeMenuLabel: "Close navigation menu",
 
       heroEyebrow: "Freshly Milled Daily • Wholesale & Retail",
-      heroTitle: "Pure Rice Bran & Quality Cattle Feed, Direct from the Mill.",
+      heroStoreName: "S.R.S Thavudu Mill",
+      heroTitle: "Pure Karukka Rice Bran & Quality Cattle Feed, Direct from the Mill.",
       heroSubtitle:
-        "Welcome to S.R.S Thavudu Mill. We supply clean, nutrient-rich rice bran (thavudu), balanced cattle feed pellets, cold-pressed oil cakes, and custom grain grinding at fair daily rates for farmers and families.",
+        "Welcome to S.R.S Thavudu Mill. We supply clean, nutrient-rich karukka rice bran (thavidu), balanced cattle feed pellets, cold-pressed oil cakes, and custom grain grinding at fair daily rates for farmers and families.",
       heroCtaProducts: "View Products & Rates",
       heroCtaPreorder: "Pre-Order / Bulk Enquiry",
       stat1Title: "Fresh Daily",
@@ -354,7 +355,7 @@ window.SHOP_DATA = {
       formErrorName: "Please enter your name.",
       formErrorPhone: "Please enter a valid 10-digit phone number.",
 
-      footerAbout: "Your trusted neighborhood source for pure rice bran, quality cattle & poultry feeds, cold-pressed oil cakes, and custom grain grinding.",
+      footerAbout: "Your trusted neighborhood source for Pure Karukka Rice Bran, quality cattle & poultry feeds, cold-pressed oil cakes, and custom grain grinding.",
       footerQuickLinks: "Quick Links",
       footerContact: "Contact",
       footerNote: "Replace assets/logo.jpg and files in assets/products/ anytime. Sample rates & address editable in data.js.",
@@ -407,7 +408,7 @@ window.SHOP_DATA = {
     },
 
     ta: {
-      pageTitle: "எஸ்.ஆர்.எஸ் தவுடு மில் — தரமான கால்நடை தீவனம் & தூய அரிசி தவுடு",
+      pageTitle: "எஸ்.ஆர்.எஸ் தவுடு மில் — தரமான கால்நடை தீவனம் & சுத்தமான கருக்கா தவிடு",
       skipToContent: "முதன்மை உள்ளடக்கத்திற்குச் செல்ல",
       navHome: "முகப்பு",
       navProducts: "பொருட்கள்",
@@ -420,9 +421,10 @@ window.SHOP_DATA = {
       closeMenuLabel: "பட்டியலை மூட",
 
       heroEyebrow: "தினமும் புதிய அரைவை • மொத்தம் & சில்லறை",
-      heroTitle: "தூய அரிசி தவுடு & தரமான கால்நடை தீவனம் — நேரடியாக மில்லில் இருந்து.",
+      heroStoreName: "எஸ்.ஆர்.எஸ் தவுடு மில்",
+      heroTitle: "சுத்தமான கருக்கா தவிடு & தரமான கால்நடை தீவனம் — நேரடியாக மில்லில் இருந்து.",
       heroSubtitle:
-        "எஸ்.ஆர்.எஸ் தவுடு மில்லுக்கு அன்புடன் வரவேற்கிறோம். விவசாயிகள் மற்றும் குடும்பங்களுக்காக சுத்தமான அரிசி தவுடு, சத்தான மாட்டுத் தீவனம், செக்கு புண்ணாக்கு மற்றும் தானிய அரைவை சேவையை நியாயமான விலையில் வழங்குகிறோம்.",
+        "எஸ்.ஆர்.எஸ் தவுடு மில்லுக்கு அன்புடன் வரவேற்கிறோம். விவசாயிகள் மற்றும் குடும்பங்களுக்காக சுத்தமான கருக்கா தவிடு, சத்தான மாட்டுத் தீவனம், செக்கு புண்ணாக்கு மற்றும் தானிய அரைவை சேவையை நியாயமான விலையில் வழங்குகிறோம்.",
       heroCtaProducts: "பொருட்கள் & விலை",
       heroCtaPreorder: "முன்பதிவு / மொத்த ஆர்டர்",
       stat1Title: "தினசரி புதியது",
@@ -578,7 +580,7 @@ window.SHOP_DATA = {
       formErrorName: "உங்கள் பெயரை உள்ளிடவும்.",
       formErrorPhone: "சரியான 10 இலக்க தொலைபேசி எண்ணை உள்ளிடவும்.",
 
-      footerAbout: "தூய அரிசி தவுடு, தரமான கால்நடை & கோழி தீவனங்கள், செக்கு புண்ணாக்கு மற்றும் தானிய அரைவை சேவைக்கான உங்கள் நம்பகமான இடம்.",
+      footerAbout: "சுத்தமான கருக்கா தவிடு, தரமான கால்நடை & கோழி தீவனங்கள், செக்கு புண்ணாக்கு மற்றும் தானிய அரைவை சேவைக்கான உங்கள் நம்பகமான இடம்.",
       footerQuickLinks: "விரைவு இணைப்புகள்",
       footerContact: "தொடர்பு விவரம்",
       footerNote: "assets/logo.jpg மற்றும் assets/products/ படங்களை எப்போது வேண்டுமானாலும் மாற்றலாம். மாதிரி விலைகள் data.js-ல் உள்ளன.",

@@ -3153,3 +3153,18 @@ a {
     transform: none;
   }
 }
+/* Large shop name on the home screen */
+.hero-store-name {
+  margin: 0 0 10px;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2.5rem, 11vw, 4.8rem);
+  line-height: 1.12;
+  color: #E3B155;
+}
+
+@media (max-width: 599px) {
+  .hero-title { font-size: 1.6rem; line-height: 1.3; }
+  .site-header .brand-name { font-size: 1.1rem; white-space: normal; }
+  .site-header .brand-sub { display: none; }
+}
