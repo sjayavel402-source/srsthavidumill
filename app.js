@@ -9,7 +9,6 @@
   if (!DATA) return;
 
   const STORAGE_LANG_KEY = "srs_thavudu_lang";
-  const STORAGE_PREORDERS_KEY = "srs_thavudu_preorders";
 
   let currentLang = getSavedLang();
   let activeCategory = "all";
@@ -140,6 +139,12 @@
     });
     $$("[data-wa-text]").forEach((el) => {
       el.textContent = waDisplay;
+    });
+
+    $$("[data-phone2]").forEach((a) => {
+      a.style.display = info.phone2Href ? "block" : "none";
+      a.href = `tel:${info.phone2Href || ""}`;
+      a.textContent = info.phone2Display || "";
     });
 
     const shopName = currentLang === "ta" ? DATA.brand.nameTa : DATA.brand.nameEn;
@@ -877,13 +882,6 @@
 
     const createAndShowTicket = () => {
       const code = `SRS-${Math.floor(1000 + Math.random() * 9000)}`;
-      try {
-        const list = JSON.parse(localStorage.getItem(STORAGE_PREORDERS_KEY) || "[]");
-        list.unshift({ code, ...poState, date: $("#po-date")?.value, name: poName.value.trim(), createdAt: Date.now() });
-        localStorage.setItem(STORAGE_PREORDERS_KEY, JSON.stringify(list.slice(0, 10)));
-      } catch (_) {
-        // ignore
-      }
       if (refCodeEl) refCodeEl.textContent = code;
       if (refWaLink) refWaLink.href = buildWhatsAppUrl(buildPreorderMessage(code));
       if (refTicket) refTicket.hidden = false;
@@ -895,16 +893,10 @@
       if (!validateFields(poName, poPhone, poErrName, poErrPhone)) return;
       const code = createAndShowTicket();
       trackAnonymous("preorder_click", poState.productId);
-      showToast(`${t("poRefHeading")} (${code})`);
+      showToast(t("poRefHeading"));
       window.open(buildWhatsAppUrl(buildPreorderMessage(code)), "_blank", "noopener");
     });
 
-    $("#po-save-ref-btn")?.addEventListener("click", () => {
-      if (!validateFields(poName, poPhone, poErrName, poErrPhone)) return;
-      const code = createAndShowTicket();
-      trackAnonymous("preorder_click", poState.productId);
-      showToast(`${t("poRefHeading")} (${code})`);
-    });
 
     const bkForm = $("#bulk-form");
     const bkName = $("#bk-name");
@@ -913,6 +905,9 @@
     const bkErrPhone = $("#bk-err-phone");
     const bkErrProds = $("#bk-err-products");
     const bkFeedback = $("#bk-feedback");
+
+    const bkDate = $("#bk-date");
+    if (bkDate) bkDate.min = new Date().toLocaleDateString("en-CA");
 
     const getBulkSelection = () =>
       $$("#bk-products-group input:checked")
@@ -937,6 +932,7 @@
       const freq = $("#bk-freq")?.value || "";
       const locText = $("#bk-location")?.value.trim() || "-";
       const notes = $("#bk-notes")?.value.trim() || "";
+      const needDate = $("#bk-date")?.value || "-";
       const items = getBulkSelection().join(", ");
 
       if (currentLang === "ta") {
@@ -947,6 +943,8 @@
           `பொருட்கள்: ${items}`,
           `அளவு: ${vol} (${freq})`,
           `ஊர்: ${locText}`,
+          `தேவைப்படும் தேதி: ${needDate}`,
+          `மொத்த விலை / தள்ளுபடி சொல்லுங்கள்.`,
           `பெயர்: ${bkName.value.trim()}`,
           `தொலைபேசி: ${bkPhone.value.trim()}`,
           notes ? `குறிப்பு: ${notes}` : "",
@@ -961,6 +959,8 @@
         `Products: ${items}`,
         `Volume: ${vol} (${freq})`,
         `Location: ${locText}`,
+        `Date needed: ${needDate}`,
+        `Please share your bulk discount rate.`,
         `Contact: ${bkName.value.trim()}`,
         `Phone: ${bkPhone.value.trim()}`,
         notes ? `Notes: ${notes}` : "",
@@ -977,12 +977,6 @@
       window.open(buildWhatsAppUrl(buildBulkMsg()), "_blank", "noopener");
     });
 
-    $("#bk-save-btn")?.addEventListener("click", () => {
-      if (!validateBulk()) return;
-      bkFeedback.hidden = false;
-      bkFeedback.innerHTML = `<strong>${escapeHtml(t("bkSavedHeading"))}</strong> ${escapeHtml(t("bkSavedSub"))}`;
-      showToast(t("bkSavedHeading"));
-    });
   }
 
   function setupPromoVideo() {
@@ -1326,10 +1320,11 @@
           <div class="chat-contact-line">
             <span>${escapeHtml(r.phoneLabel)}</span>
             <a href="tel:${escapeHtml(DATA.contact.phoneHref)}">${escapeHtml(DATA.contact.phoneDisplay)}</a>
+            ${window.shopInfo && window.shopInfo.phone2Href ? `<a href="tel:${escapeHtml(window.shopInfo.phone2Href)}">${escapeHtml(window.shopInfo.phone2Display)}</a>` : ""}
           </div>
           <div class="chat-contact-line">
             <span>${escapeHtml(r.whatsappLabel)}</span>
-            <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener">${escapeHtml(DATA.contact.phoneDisplay)}</a>
+            <a href="${escapeHtml(waUrl)}" target="_blank" rel="noopener">${escapeHtml(DATA.contact.whatsappDisplay)}</a>
           </div>
           <div class="chat-msg-actions">
             <a href="tel:${escapeHtml(DATA.contact.phoneHref)}" class="chat-inline-btn">${escapeHtml(r.callNowBtn)}</a>

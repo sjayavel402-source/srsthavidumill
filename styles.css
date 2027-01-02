@@ -3168,3 +3168,78 @@ a {
   .site-header .brand-name { font-size: 1.1rem; white-space: normal; }
   .site-header .brand-sub { display: none; }
 }
+/* ==========================================================================
+   2027 UI / UX polish (added at the end so it overrides the rules above)
+   ========================================================================== */
+.how-steps {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 22px;
+  padding: 0;
+  list-style: none;
+  counter-reset: step;
+}
+.how-steps li {
+  counter-increment: step;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1 220px;
+  padding: 12px 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-weight: 600;
+}
+.how-steps li::before {
+  content: counter(step);
+  flex: 0 0 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--green-900);
+  color: var(--gold-400);
+}
+.bulk-note {
+  margin: 0 0 18px;
+  padding: 12px 14px;
+  border-radius: var(--radius-sm);
+  background: var(--gold-100);
+  font-weight: 600;
+}
+.bulk-form-card .form-actions .btn { width: 100%; min-height: 52px; }
+
+/* easier to tap and read */
+.btn { min-height: 44px; }
+input, select, textarea { font-size: 16px; }
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 3px solid var(--gold-500);
+  outline-offset: 2px;
+}
+.product-card { transition: transform 0.25s var(--ease), box-shadow 0.25s var(--ease); }
+.product-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+
+@media (max-width: 767px) {
+  .chat-fab { display: none; }           /* bottom bar already has Chat */
+  .chatbot-panel:not([hidden]) ~ .chat-fab { display: none; }
+  .brand-name { font-size: 0.98rem; white-space: nowrap; }
+  .section { padding-top: 44px; padding-bottom: 44px; }
+  .hero-subtitle { font-size: 0.95rem; }
+  .hero-cta-group { flex-direction: column; align-items: stretch; }
+  .hero-cta-group .btn { justify-content: center; }
+  .product-media { aspect-ratio: 16 / 9; }
+  .product-desc {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .how-steps { flex-direction: column; gap: 8px; }
+  .how-steps li { flex: none; padding: 10px 12px; }
+}
+@media (max-width: 370px) {
+  .brand-name { white-space: normal; }
+}
+.toast { white-space: normal; text-align: center; max-width: calc(100vw - 32px); }
